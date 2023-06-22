@@ -33,6 +33,7 @@
 ## 3.3 Welche Spalten im Datenset sind für eine mögliche Visualisierung relevant? 
 * Unique Idenifier definieren
 * Auswählen welche Spalten in Visualize dargestellt werden sollen
+* Welches sind Key-Dimensions (datensatzbeschreibende Spalten) oder Measure-Dimensions (messdatentragende Spalten)
 
 ## 3.4 Ist der Datensatz in DE, FR, IT, und EN vorhanden?
 * Ja

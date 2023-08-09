@@ -4,7 +4,7 @@
 
 ### Neues Projekt erstellen
 
-![new_proj](https://github.com/lddi/bafu/assets/111350367/9b3e73f9-8159-4331-a69b-747432655314)
+![new_proj](https://github.com/visualize-admin/visualization-tool/assets/111350367/894aec2d-159e-4468-a6a6-c98591cf6d54)
 
 **Project name:** 
 
@@ -29,7 +29,7 @@ Der _Cube identifier_ bestimmt den URI (Link) welcher eindeutig auf dein Projekt
 
 Via das ➕ oder den "upload one"-Link können CSV vom Rechner via _browse files_ oder drag-and-drop in den Cube Creator geladen werden.
 
-![upload_csv_1](https://github.com/lddi/bafu/assets/111350367/d35de2cc-04ff-4004-bf6a-62e71a4d14d4)
+![upload_csv_1](https://github.com/visualize-admin/visualization-tool/assets/111350367/55c37f7c-d5d4-49d7-b041-ce6950cb5b9e)
 
 Mit dem "Upload"-Button bestätigen und falls dieser erfolgreich war, schliesst sich das Fenster selbstständig.
 
@@ -38,7 +38,7 @@ Mit dem "Upload"-Button bestätigen und falls dieser erfolgreich war, schliesst 
 In diesem Schritt werden sämtliche Spalten ausgewählt, welche relevant sind und entsprechend in LINDAS gewerden sollen. Hier sind es alle Spalten, welche benötigt werden.
 Mit dem Button _Create table from selected columns_ erstellen wir nun eine Tabelle mit unseren Spalten.
 
-![mapping](https://github.com/lddi/bafu/assets/111350367/a25018a1-8983-42fa-9bb3-cb3bd77ce6db)
+![mapping](https://github.com/visualize-admin/visualization-tool/assets/111350367/3ac5bc09-1bd4-48fd-8b2f-15d22945eceb)
 
 **Source CSV file** ist für unser Beispiel nicht relevant, da wir nun ein CSV-File benutzen.
 
@@ -84,8 +84,8 @@ Nachdem sämtliche Spalten mit Metadaten versorgt worden sind auf den Reiter _2.
 
 Um die allgemeinen Metadaten des Cubes zu bearbeiten auf das Stiftsymbol neben dem Titel _"Missing cube title"_ klicken.
 
-![edit_cube_metadata_1](https://github.com/lddi/bafu/assets/111350367/0dc80667-b50f-4455-9d1f-e3fd64bbb5e1)
-![edit_cube_metadata_2](https://github.com/lddi/bafu/assets/111350367/5e15a597-66bf-44be-963c-b7c49182f4ba)
+![edit_cube_metadata_1](https://github.com/visualize-admin/visualization-tool/assets/111350367/1adc7f6f-0d38-4926-afcf-46253a73f25d)
+![edit_cube_metadata_2](https://github.com/visualize-admin/visualization-tool/assets/111350367/ad36e50b-5128-4edd-a699-60c56128a006)
 
 In diesem Dokument wird nur auf die wichtigsten Angaben eingegangen, welche gängigerweise in den meisten Cubes verwendet werden.
 
@@ -122,9 +122,8 @@ Unter welcher Kategorie der Datensatz fällt beziehungsweise um welches Thema si
 
 Nur relevant, falls der Datensatz auf opendata.swiss publiziert werden soll (was jedoch bei einer finalisierten Publikation meistens der falls sein wird)
 
-![edit_cube_metadata_3](https://github.com/lddi/bafu/assets/111350367/57ac7b9c-719b-4b66-958d-3388886fdb67)
-![edit_cube_metadata_4](https://github.com/lddi/bafu/assets/111350367/f4458235-6efa-4aeb-8c4d-16da5d750d72)
-
+![edit_cube_metadata_3](https://github.com/visualize-admin/visualization-tool/assets/111350367/a8e64916-1c02-4ae6-bd32-f35b610df124)
+![edit_cube_metadata_4](https://github.com/visualize-admin/visualization-tool/assets/111350367/debfe0de-22a3-420a-a3d1-810a453a4c5f)
 
 **License**
 
@@ -182,10 +181,9 @@ Nur bei Koordinaten, Flächen oder Zeitangaben notwendig. Bei Zeitangaben noch z
 
 Um eine einer Spalte eine Shared Dimension hinzuzufügen auf das Kettensymbol klicken neben dem Spalten Namen und Bearbeitungssymbol
 
-![shared_dimensions_1](https://github.com/lddi/bafu/assets/111350367/02b0f22e-666b-44c4-827f-1e5f9dbba23e)
+![shared_dimensions_1](https://github.com/visualize-admin/visualization-tool/assets/111350367/4ed1d046-950a-44a5-a711-ca4b0eb6d2e1)
 
-
-![shared_dimensions_2](https://github.com/lddi/bafu/assets/111350367/2360b038-f551-46fb-8312-ae30d6adc2c7)
+![shared_dimensions_2](https://github.com/visualize-admin/visualization-tool/assets/111350367/6e36c409-d93d-49c4-9e16-c15d9cf288ee)
 
 **Auto-fill from Shared Dimension**
 

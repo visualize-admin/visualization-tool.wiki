@@ -151,6 +151,9 @@ In der Regel wird dort der genaue Link zum Datenset / Publikation angegeben, ode
 
 ### Edit dimension metadata
 
+![edit_dimension_property_1](https://github.com/visualize-admin/visualization-tool/assets/111350367/302ab060-034e-4768-8568-53c96097b4b4)
+![edit_dimension_property_2](https://github.com/visualize-admin/visualization-tool/assets/111350367/dfb965bd-b538-4a36-8a1f-46482cca787e)
+
 **Name**
 
 Name der Spalte in allen im Datensatz vorhandenen Sprachen
